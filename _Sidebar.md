@@ -6,7 +6,7 @@
 * [[Distro Rules]]
 
 **Essentials**
-* [[Home]]
+* [[Home](http://pentoo.ch)]
 * [[Getting Started]]
   * [[Installation|getting-started#installation]]
   * [[Set-up|getting-started#set-up]]
