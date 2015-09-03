@@ -49,6 +49,15 @@ where sda3 is an encrypted partition meant to hide. Then use this command (as ro
 udevadm trigger
 ## Troubleshooting a Pentoo Installation
 #### Compilation errors
+##### Unable to compile app-exploits/packetstormexploits-meta-2000:0/0::pentoo
+    cd /usr/portage/distfiles/
+    wget --no-check-certificate http://dl.packetstormsecurity.net/1412-exploits/2014-exploits.tgz
+    wget --no-check-certificate http://dl.packetstormsecurity.net/1312-exploits/2013-exploits.tgz
+    wget --no-check-certificate http://dl.packetstormsecurity.net/1212-exploits/2012-exploits.tgz
+    wget --no-check-certificate http://dl.packetstormsecurity.net/1112-exploits/2011-exploits.tgz
+    wget --no-check-certificate http://dl.packetstormsecurity.net/1012-exploits/2010-exploits.tgz
+    emerge packetstormexploits-meta -1 -va
+    
 ##### Unable to compile a kernel module
     * ERROR: sys-kernel/spl-0.6.2-r3::gentoo failed:
     * ERROR: sys-fs/zfs-kmod-0.6.2-r3::gentoo failed:
