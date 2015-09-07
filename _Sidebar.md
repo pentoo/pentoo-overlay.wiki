@@ -11,6 +11,9 @@
   * [[Installation|getting-started#installation]]
   * [[Set-up|getting-started#set-up]]
   * [[Update|getting-started#update]]
+* [[Installation]]
+* [[Set-up]]
+* [[Update]]
 * [[FAQ]]
 * [Download](http://pentoo.ch/download/)
 
