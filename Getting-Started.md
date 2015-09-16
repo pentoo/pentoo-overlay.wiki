@@ -13,6 +13,7 @@ Run the following command, replacing /dev/sdx with your drive, e.g. /dev/sdb. (d
 ```
 dd bs=512k if=/path/to/pentoo-amd64-hardened-2015.0_RC*.iso of=/dev/sdx && sync
 ```
+and wait patiently until the process is completed.
 
 *Creating on Windows*
 
@@ -27,6 +28,8 @@ Run the following command, replacing /dev/diskx with your drive, e.g. /dev/disk7
 ```
 sudo dd if=/path/to/pentoo-amd64-hardened-2015.0_RC*.iso of=/dev/diskx bs=1m
 ```
+and wait patiently until the process is completed.
+
 #Set-up
 
 ####Introduction
