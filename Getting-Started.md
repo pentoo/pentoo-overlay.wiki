@@ -223,6 +223,13 @@ etc-update
 eclean-dist -d && eclean-pkg -d
 ````
 *Check /var/log/portage/elog/summary.log file*
+
+#####Kernel update
+Follow the usual Gentoo way. Once the source is installed, download the latest config and run:
+````
+genkernel --no-clean --luks --gpg all
+````
+
 #####You might need to run extra commands. For example:
 ````
 emerge @x11-module-rebuild
