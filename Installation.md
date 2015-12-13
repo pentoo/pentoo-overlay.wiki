@@ -71,3 +71,9 @@
 <a href="http://i.imgur.com/TVZrtiK.png">
   <img src="http://imgur.com/TVZrtiKl.png" />
 </a>
+<a href="http://i.imgur.com/drL6qgq.png">
+  <img src="http://imgur.com/drL6qgql.png" />
+</a>
+<a href="http://i.imgur.com/SBSTnBO.png">
+  <img src="http://imgur.com/SBSTnBOl.png" />
+</a>
