@@ -11,7 +11,7 @@
   * [[Installation|getting-started#installation]]
   * [[Set-up|getting-started#set-up]]
   * [[Update|getting-started#update]]
-* [[Installation]]
+* [[Pentoo Installer]]
 * [[Set-up]]
 * [[Update]]
 * [[FAQ]]
