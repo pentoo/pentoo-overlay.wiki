@@ -68,3 +68,6 @@
 <a href="http://i.imgur.com/suGS4q8.png">
   <img src="http://imgur.com/suGS4q8l.png" />
 </a>
+<a href="http://i.imgur.com/TVZrtiK.png">
+  <img src="http://imgur.com/TVZrtiKl.png" />
+</a>
