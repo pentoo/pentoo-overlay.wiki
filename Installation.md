@@ -83,3 +83,9 @@
 <a href="http://i.imgur.com/fThXNVD.png">
   <img src="http://imgur.com/fThXNVDl.png" />
 </a>
+<a href="http://i.imgur.com/tZXDE8d.png">
+  <img src="http://imgur.com/tZXDE8dl.png" />
+</a>
+<a href="http://i.imgur.com/j0Oep7I.png">
+  <img src="http://imgur.com/j0Oep7Il.png" />
+</a>
