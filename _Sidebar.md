@@ -11,10 +11,8 @@
   * [[Installation|getting-started#installation]]
   * [[Set-up|getting-started#set-up]]
   * [[Update|getting-started#update]]
+  * [[Remove|getting-started#remove]]
 * [[Pentoo Installer]]
-* [[Set-up]]
-* [[Update]]
-* [[Remove]]
 * [[FAQ]]
 * [Download](http://pentoo.ch/download/)
 
