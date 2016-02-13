@@ -14,6 +14,7 @@
 * [[Pentoo Installer]]
 * [[Set-up]]
 * [[Update]]
+# [[Remove]]
 * [[FAQ]]
 * [Download](http://pentoo.ch/download/)
 
