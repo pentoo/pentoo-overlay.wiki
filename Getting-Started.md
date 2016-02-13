@@ -226,7 +226,7 @@ python-updater
 
 Discussion and support available on irc.freenode.net  **#pentoo**
 
-#Removing the overlay
+#Remove
 
 Uninstall whatever was installed
 ````
