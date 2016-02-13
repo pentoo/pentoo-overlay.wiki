@@ -122,7 +122,7 @@ emerge -C pentoo-wireless
 ````
 If you installed multiple individual packages, use the following command to get the list:
 ````
-cd /var/db/pkg ; for x in */* ; do [[ -f "${x}/repository" ]] && echo ${x} cat ${x}/repository ; done | grep pentoo
+cd /var/db/pkg ; for x in */* ; do [[ `cat ${x}/repository` == "pentoo" ]] && echo "${x}"; done
 ````
 Clean up the system and remove the overlay from your repository:
 ````
