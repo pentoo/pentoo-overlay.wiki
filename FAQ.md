@@ -51,6 +51,11 @@ udevadm trigger
 #### Compilation errors
 ##### Unable to compile app-exploits/packetstormexploits-meta-2000:0/0::pentoo
     cd /usr/portage/distfiles/
+    wget --no-check-certificate http://dl.packetstormsecurity.net/1501-exploits/1501-exploits.tgz
+    wget --no-check-certificate http://dl.packetstormsecurity.net/1502-exploits/1502-exploits.tgz
+    wget --no-check-certificate http://dl.packetstormsecurity.net/1503-exploits/1503-exploits.tgz
+    wget --no-check-certificate http://dl.packetstormsecurity.net/1504-exploits/1504-exploits.tgz
+    wget --no-check-certificate http://dl.packetstormsecurity.net/1505-exploits/1505-exploits.tgz
     wget --no-check-certificate http://dl.packetstormsecurity.net/1412-exploits/2014-exploits.tgz
     wget --no-check-certificate http://dl.packetstormsecurity.net/1312-exploits/2013-exploits.tgz
     wget --no-check-certificate http://dl.packetstormsecurity.net/1212-exploits/2012-exploits.tgz
