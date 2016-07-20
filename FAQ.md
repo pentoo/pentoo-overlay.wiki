@@ -37,6 +37,34 @@ There are number of USE flags which can be disabled. For example:
     net-misc/networkmanager -modemmanager
 Use eix or examine each ebuild for more details
 
+#### How to configure proxy for the overlay
+
+Please customize the proxy variable in /etc/layman/layman.cfg
+         
+     proxy  : http://[user:pass@]www.my-proxy.org:3128
+
+If unset, layman will use the http_proxy environment variable.
+To use this method:
+
+     cd /etc/env.d
+     sudo touch 99local
+     sudo nano 99local
+
+and please add:
+
+     http_proxy="http://YourProxyAddress:YourProxyPortNumber"
+     https_proxy="http://YourProxyAddress:YourProxyPortNumber"
+     ftp_proxy="http://YourProxyAddress:YourProxyPortNumber"
+
+And then to apply changes to the system:
+
+     sudo env-update && source /etc/profile
+
+To check this variable:
+
+     sudo echo $http_proxy
+
+
 #### Restrict Thunar from showing encrypted partitions
 For some reason, Thunar will sometimes show encrypted partitions as removable devices. To restrict thunar from showing encrypted partitions:
 
