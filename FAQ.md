@@ -64,6 +64,10 @@ To check this variable:
 
      sudo echo $http_proxy
 
+and then:
+
+     git config --global http.proxy $http_proxy
+     layman -S
 
 #### Restrict Thunar from showing encrypted partitions
 For some reason, Thunar will sometimes show encrypted partitions as removable devices. To restrict thunar from showing encrypted partitions:
