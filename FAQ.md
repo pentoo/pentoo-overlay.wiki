@@ -69,6 +69,10 @@ and then:
      git config --global http.proxy $http_proxy
      layman -S
 
+If you use a local proxy such as CNTLM to authenticate through a corporate proxy server or for whatever other reason, you should be aware that you may experience a several minute delay in GIT making the first connection to the proxy. This could be caused by GIT/cURL resolving localhost to an IPv6 address first ::1 and trying to connect to that before timing out (in my case, after 2.5 minutes). The reason that Windows doesn't instantly refuse the connection is not known. After the timeout, cURL will then try the IPv4 version of 127.0.0.1. If your local proxy only listens on the IPv4 address (which seems a common occurrence), make sure you define the proxy as such:
+
+     git config http.proxy http://127.0.0.1:8080
+
 To troubleshoot problems with your proxy, you can set the following environment variables:
 
      set GIT_TRACE=1
