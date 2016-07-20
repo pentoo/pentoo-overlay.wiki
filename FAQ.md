@@ -69,6 +69,13 @@ and then:
      git config --global http.proxy $http_proxy
      layman -S
 
+To troubleshoot problems with your proxy, you can set the following environment variables:
+
+     set GIT_TRACE=1
+     set GIT_CURL_VERBOSE=1
+
+Then run the command again and you will get much more information about what GIT and the cURL library are up to.
+
 #### Restrict Thunar from showing encrypted partitions
 For some reason, Thunar will sometimes show encrypted partitions as removable devices. To restrict thunar from showing encrypted partitions:
 
