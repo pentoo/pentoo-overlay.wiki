@@ -20,4 +20,3 @@
 **Features**
 * [[List]]
 * [[Tools]]
-* [[Customization]]
