@@ -1,4 +1,4 @@
-<a href="http://pentoo.ch"><img src="https://avatars0.githubusercontent.com/u/6411603?v=3&s=200" align="left" hspace="10" vspace="6"></a>
+<a href="http://pentoo.ch"><img src="https://avatars0.githubusercontent.com/u/6411603?v=3&s=200" align="center" hspace="1" vspace="1"></a>
 
 **About**
 * [[Overview]]
