@@ -13,6 +13,7 @@
   * [[Update|getting-started#update]]
   * [[Remove|getting-started#remove]]
 * [[Pentoo Installer]]
+* [[Customization]]
 * [[FAQ]]
 * [Download](http://pentoo.ch/download/)
 
