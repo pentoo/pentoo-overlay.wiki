@@ -1,5 +1,10 @@
 <a href="http://pentoo.ch"><img src="https://github.com/pentoo/pentoo-overlay/wiki/images/pentoo1.png"></a>
 
+## Download
+
+http://www.pentoo.ch/isos/Beta/
+gpg --keyserver hkps.pool.sks-keyservers.net --recv-keys A5DD1427DD11F94A
+
 ## Installation
 
 **BIOS and UEFI Bootable USB :: Quick Install**
