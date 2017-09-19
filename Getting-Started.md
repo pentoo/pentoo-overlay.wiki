@@ -2,7 +2,7 @@
 
 ## Download
 
-http://www.pentoo.ch/isos/Beta/
+Please download copy of [The 'Beta ISO'](http://www.pentoo.ch/isos/Beta/) form the beta download folder.
 
 gpg --keyserver hkps.pool.sks-keyservers.net --recv-keys A5DD1427DD11F94A
 
