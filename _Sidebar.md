@@ -18,7 +18,3 @@
   * [[Remove]]
 * [[Customization]]
 * [[FAQ]]
-
-**Features**
-* [[List]]
-* [[Tools]]
