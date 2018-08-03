@@ -38,6 +38,8 @@ and wait patiently until the process is completed.
 
 ## Set-up
 
+**WARNING**: Very recently some changes were pushed to Pentoo which moved the Pentoo Overlay from /var/lib/layman to /var/db/repos.
+
 #### Introduction
 Pentoo Linux can be used as an overlay bringing a full set of tools and settings to an existing stable Gentoo setup.
 
@@ -166,9 +168,31 @@ eselect profile set <number>
 ````
 *Follow the pentoo-updater below*
 ### On regular basis
-Pay extra attention on upgrading kernel, gcc, python or any other system package. It is important to upgrade these packages properly before moving to the next step. You might also need to understand Upgrading Gentoo generic guideline
+Pay extra attention on upgrading kernel, gcc, python or any other system package. It is important to upgrade these packages properly before moving to the next step. You might also need to understand Upgrading Gentoo generic guideline.
 
-*This will become the pentoo-updater script soon*
+Very recently some changes were pushed to Pentoo which moved the Pentoo Overlay from /var/lib/layman to /var/db/repos so:
+
+##### If you have /var/db/repos/pentoo:
+
+````
+cd /var/db/repos/pentoo
+git pull
+./scripts/pentoo-updater.sh
+````
+
+everything should work now,
+
+
+##### If you have /var/lib/layman/pentoo:
+
+````
+cd /var/lib/layman/pentoo
+git pull
+./scripts/pentoo-updater.sh
+````
+
+everything should work now,
+
 
 ##### This syncs the gentoo and pentoo repos like "apt-get update" in debian
 ````
