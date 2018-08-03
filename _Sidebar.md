@@ -13,6 +13,9 @@
   * [Download](http://pentoo.ch/download/)
   * [[BIOS and UEFI Bootable USB]]
   * [[Pentoo Installer]]
+  * [[Set-up]]
+  * [[Update]]
+  * [[Remove]]
 * [[Customization]]
 * [[FAQ]]
 
