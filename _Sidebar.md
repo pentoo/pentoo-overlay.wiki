@@ -10,11 +10,12 @@
 **Essentials**
 * [Home](http://pentoo.ch)
 * [[Getting Started]]
+  * [[BIOS and UEFI Bootable USB]]
+  * [[Pentoo Installer]]
   * [[Installation|getting-started#installation]]
   * [[Set-up|getting-started#set-up]]
   * [[Update|getting-started#update]]
   * [[Remove|getting-started#remove]]
-* [[Pentoo Installer]]
 * [[Customization]]
 * [[FAQ]]
 * [Download](http://pentoo.ch/download/)
