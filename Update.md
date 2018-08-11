@@ -116,22 +116,25 @@ eclean-dist -d && eclean-pkg -d
 Follow the usual Gentoo way. Once the source is installed, download the latest config and run:
 ````
 genkernel --no-clean --luks --gpg all
+emerge @module-rebuild
 ````
+and add a new boot menu in the /boot/grub/menu.lst file 
 
 ##### You might need to run extra commands. For example:
 ````
 emerge @x11-module-rebuild
 eselect java-vm set system icedtea-bin-7
 ````
-*Run the following command under each regular user's account*
-##### Regenerate the main menu for XFCE WM (or "-e" for e17, "-k" for KDE)
-````
-genmenu.py -x
-````
 after python/perl upgrade:
 ````
 perl-cleaner --modules
 python-updater
+````
+
+*Run the following command under each regular user's account*
+##### Regenerate the main menu for XFCE WM (or "-e" for e17, "-k" for KDE)
+````
+genmenu.py -x
 ````
 
 Discussion and support available on irc.freenode.net  **#pentoo**
