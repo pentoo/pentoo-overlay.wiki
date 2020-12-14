@@ -41,8 +41,8 @@ mkdir -p /etc/portage/make.profile
 ````
 Create the /etc/portage/make.profile/parent file with the following context:
 ````
-gentoo:hardened/linux/amd64                                                                                                     
-gentoo:targets/desktop
+gentoo:default/linux/amd64/17.1/hardened
+gentoo:targets/desktop/
 pentoo:pentoo/overlay
 ````
 switch to that profile
